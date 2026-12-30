@@ -1,0 +1,4 @@
+hello world
+hello everyone
+welcome to os lab
+
